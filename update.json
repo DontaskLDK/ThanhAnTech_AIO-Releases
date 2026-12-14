@@ -1,7 +1,7 @@
 {
-  "notes": "12.8.78 (V4.1) BIG UPDATE: loai bo va tinh gian nhung van day du chuc nang nhu cu. The hien thi giam tu 174 xuong 126, bo han WinPE, don code chet, dung luong giam tu 26,7MB xuong 24,5MB, giao dien gon dep hon. Chuc nang manh hon: chong trao linh kien, quet ma doc khoi dong, SMART sau, sao luu khoa BitLocker ma hoa, nhat ky hoan tac, go app sau, sao luu moi tai khoan, quet LAN, may in 22 ma loi, IRST boot.wim, test USB gia, pin/man hinh/phim/chuot sau, goi nghe, debloat, driver offline, autoruns, phan vung, go VGA sach, LAN 2 may, WiFi, Ventoy, MBR sang GPT, VRAM sau, test VGA kieu FurMark tu dung 90 do, chan doan tu tat/man hinh xanh, chuyen may cu sang may moi, so may + phieu tiem + dinh gia, tim kiem trieu chung, cai phan mem khong mang dung offline ngay, go rac het bao that bai oan, goi may moi tu tat BitLocker, tat cap nhat an la tat luon, doi chieu seri o tranh xoa nham. Ban Public the can thiep sau khoa KTV. Mong moi nguoi gop y de tool hoan thien hon - nhan tin qua Telegram hoac Facebook ThanhAnTech.",
-  "sha256": "27e0b7faec0b0ff01752e90f90798d4da4a952be7ba80e4609f4bce63c84b86d",
-  "url": "https://github.com/DontaskLDK/ThanhAnTech_AIO-Releases/releases/download/v12.8.78/ThanhAnTech_AIO_V4_1_Public.exe",
-  "version": "12.8.78",
+  "notes": "12.8.79 (V4.2) BIG UPDATE giao dien liquid glass pha Iron Man: nen chuyen mau vet sang mem, the kinh bo goc lon vien sang, menu doc va khung thuc thi vien kinh bo tron, vong bieu tuong the hai manh mau (nua tren theo mau the), man hinh khoi dong logo + meo, sang toi tu dong theo Windows, the Gon/Thoang chon duoc, hop thoai dong bo vien kinh, logo TA dung nguyen ban, icon vui hinh meo. Sua popup Quick Check liet ke theo linh kien cuon duoc, RAM han khong con bao sai, suc khoe pin sau ket luan dung (pin chai 21% ra THEO DOI). Dung luong van khoang 24MB. Ban Public: the can thiep sau khoa KTV, chi doc mo tu do. Mong moi nguoi gop y de tool hoan thien hon - nhan tin qua Telegram hoac Facebook ThanhAnTech.",
+  "sha256": "79ba0c7683874cbff565d6682d12c39a68e5b0b18282184e5c803756aaf527b5",
+  "url": "https://github.com/DontaskLDK/ThanhAnTech_AIO-Releases/releases/download/v12.8.79/ThanhAnTech_AIO_V4_2_Public.exe",
+  "version": "12.8.79",
   "ktv_pass": "thanhan2806"
 }
