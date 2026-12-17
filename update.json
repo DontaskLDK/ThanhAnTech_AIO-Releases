@@ -1,7 +1,7 @@
 {
-  "notes": "Tang toc do ung dung.",
-  "sha256": "36532564758670fd958930f6904d3a9c2412862f7aa31045b4572b5605de5af4",
-  "url": "https://github.com/DontaskLDK/ThanhAnTech_AIO-Releases/releases/download/v12.8.82/ThanhAnTech_AIO_V4_5_Public.exe",
-  "version": "12.8.82",
+  "version": "12.8.83",
+  "url": "https://github.com/DontaskLDK/ThanhAnTech_AIO-Releases/releases/download/v12.8.83/ThanhAnTech_AIO_V4_6_Public.exe",
+  "sha256": "ae3268dedb676dda5f928ea624e4c6ecb1b41a51acda1f239e60f0c8867b0704",
+  "notes": "- Sua loi mo tool bao thieu runtime DLL tren may chua cai Microsoft Visual C++ Redistributable. Ban V4.6 dong goi san runtime trong file EXE, tai ve mo truc tiep khong can cai them.\n- Khong con khoa cung toan bo tool khi mot chuc nang dang chay: van dung tool binh thuong, chi chuc nang dung nhau hoac can khoi dong lai moi xep hang cho, con lai chay song song.\n- Diem suc khoe may o trang chu dong bo dung voi ket qua chan doan tong hop.\n- Thanh dang chay dung dung luc hoan tat, khong con ket dong ho va vong xoay.\n- Cai phan mem bao dung so muc da cai, may da co san va muc bo qua.\n- Debloat liet ke ro tung ung dung de tu tick chon, khong tu go khi chua duoc chon.\n- Diem khoi phuc tu bat Bao ve he thong va tu tao truoc khi chay cac chuc nang can sao luu.\n- Kiem tra link bao ro tung link con song hay loi.\n- Kiem tra cong USB va cac bai test mo cua so rieng: co ket qua la tien trinh dung, nut Dung dong that.\n- Vong xoay, icon va chu min dam sac net hon, mau icon ruc ro hon; chay nang khong con lag mat icon.\n- Preset Game va Render manh hon, van hoan nguyen duoc.\n- Ra soat cac the co dieu kien kem de khong con treo o buoc dieu kien.\n\nMong moi nguoi gop y de tool hoan thien hon - nhan tin qua Telegram hoac Facebook ThanhAnTech.",
   "ktv_pass": "thanhan2806"
 }
