@@ -1,7 +1,7 @@
 {
   "version": "12.8.85",
   "url": "https://github.com/DontaskLDK/ThanhAnTech_AIO-Releases/releases/download/v12.8.85/ThanhAnTech_AIO_V4_7_Public.exe",
-  "sha256": "6e89528df05436edd146f5b6c7287dbda21488efc3b89358a489bba2eec55d7a",
-  "notes": "- Icon mới: mèo chip TA toàn cam đậm, nét nhất, không răng cưa.\n- Thêm/bỏ yêu thích bền hơn, kể cả thẻ Bộ tối ưu; cài đặt và sổ vẫn lưu được khi thư mục hệ thống bị khóa quyền hoặc file bị khóa tạm.\n- Đổi chế độ sáng/tối mượt hơn, nhất là sáng qua tối lần đầu.\n- Múi giờ Việt Nam: đã đúng GMT+7 thì đạt, đồng bộ giờ với máy chủ lỗi mạng chỉ cảnh báo riêng, không kéo cả bước thành thất bại.\n- Định dạng ngày tháng vi-VN đặt đúng tài khoản đang dùng máy, đọc lại kiểm chứng đúng chỗ đã ghi.\n- Rà nhất quán toàn tool: nhật ký, mã thoát và kết quả báo cáo khớp trạng thái thật.\n\nMong mọi người góp ý để tool hoàn thiện hơn - nhắn tin qua Telegram hoặc Facebook ThanhAnTech.",
+  "sha256": "ec14f582c20fc49d4ba034d1b06dbf0bfc648e33a1c3224b321d7d3688446a36",
+  "notes": "Tối ưu tốc độ.",
   "ktv_pass": "thanhan2806"
 }
