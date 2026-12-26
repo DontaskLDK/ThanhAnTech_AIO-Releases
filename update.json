@@ -1,7 +1,7 @@
 {
   "version": "12.8.85",
-  "url": "https://github.com/DontaskLDK/ThanhAnTech_AIO-Releases/releases/download/v12.8.85/ThanhAnTech_AIO_V4_7_Public.exe",
-  "sha256": "ec14f582c20fc49d4ba034d1b06dbf0bfc648e33a1c3224b321d7d3688446a36",
-  "notes": "Tối ưu tốc độ.",
+  "url": "https://github.com/thanhantechdn/ThanhAnTech_AIO-Releases/releases/download/v12.8.85/ThanhAnTech_AIO_V4_7_Public.exe",
+  "sha256": "b3bca9a429af5663bf884b1dbdb3b0bd4fd689b78759e1ffd3028c0a4ce8b151",
+  "notes": "Giao diện trắng đỏ viền cam, icon ứng dụng chính, nút Website, tối ưu tốc độ và giảm delay.",
   "ktv_pass": "thanhan2806"
 }
